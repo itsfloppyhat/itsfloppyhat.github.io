@@ -1,0 +1,336 @@
+.pancake-page {
+  min-height: 100vh;
+  padding-top: 80px;
+  background: var(--bg-light);
+  animation: fadeIn 0.5s ease-out;
+}
+
+.back-button {
+  margin: 2rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--pastel-purple);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 1rem;
+}
+
+.back-button:hover {
+  background: var(--pastel-blue);
+  transform: translateX(-5px);
+}
+
+.pancake-hero {
+  background: linear-gradient(135deg, var(--pastel-peach) 0%, var(--pastel-pink) 50%, var(--pastel-purple) 100%);
+  padding: 4rem 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.pancake-title {
+  font-size: 4rem;
+  color: white;
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pancake-subtitle {
+  font-size: 1.75rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.pancake-tech-stack {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tech-badge {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.pancake-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+.pancake-section {
+  background: var(--bg-white);
+  border-radius: 20px;
+  padding: 3rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px var(--shadow);
+}
+
+.pancake-section h2 {
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, var(--pastel-purple), var(--pastel-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.pancake-section p {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.highlight-text {
+  background: linear-gradient(135deg, var(--pastel-pink), var(--pastel-peach));
+  padding: 1.5rem;
+  border-radius: 15px;
+  color: var(--text-dark);
+  font-weight: 600;
+  border-left: 4px solid var(--pastel-purple);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-lavender));
+  padding: 1.5rem;
+  border-radius: 15px;
+  transition: all 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px var(--shadow-hover);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.feature-card h3 {
+  color: white;
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.feature-card p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.workflow-step {
+  position: relative;
+  padding: 1.5rem;
+  background: var(--bg-light);
+  border-radius: 15px;
+  transition: all 0.3s;
+}
+
+.workflow-step:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px var(--shadow);
+}
+
+.step-number {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(135deg, var(--pastel-purple), var(--pastel-blue));
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.workflow-step h4 {
+  color: var(--text-dark);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.workflow-step p {
+  color: var(--text-gray);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.tech-details {
+  margin-top: 1.5rem;
+}
+
+.tech-detail {
+  margin-bottom: 2rem;
+}
+
+.tech-detail h4 {
+  color: var(--text-dark);
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+}
+
+.tech-detail p {
+  margin-bottom: 0.5rem;
+}
+
+.tech-detail ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1rem;
+}
+
+.tech-detail li {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+  position: relative;
+  color: var(--text-gray);
+  line-height: 1.7;
+}
+
+.tech-detail li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--pastel-purple);
+  font-weight: bold;
+}
+
+.future-features {
+  list-style: none;
+  padding-left: 0;
+}
+
+.future-features li {
+  padding: 1rem;
+  padding-left: 2.5rem;
+  margin-bottom: 1rem;
+  background: var(--bg-light);
+  border-radius: 10px;
+  position: relative;
+  color: var(--text-gray);
+  line-height: 1.7;
+}
+
+.future-features li::before {
+  content: '🚀';
+  position: absolute;
+  left: 1rem;
+  font-size: 1.2rem;
+}
+
+.highlight-section {
+  background: linear-gradient(135deg, var(--pastel-lavender) 0%, var(--pastel-blue) 100%);
+  border: none;
+}
+
+.highlight-section h2 {
+  color: white;
+  -webkit-text-fill-color: white;
+}
+
+.highlight-section p {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.why-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 1.5rem 0;
+}
+
+.why-list li {
+  padding-left: 2rem;
+  margin-bottom: 0.75rem;
+  color: rgba(255, 255, 255, 0.9);
+  position: relative;
+  font-size: 1.1rem;
+}
+
+.why-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--pastel-yellow);
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.closing-statement {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 1.5rem;
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-top: 2rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .pancake-hero {
+    padding: 3rem 1rem;
+  }
+
+  .pancake-title {
+    font-size: 2.5rem;
+  }
+
+  .pancake-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .pancake-content {
+    padding: 0 1rem 3rem;
+  }
+
+  .pancake-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .pancake-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .features-grid,
+  .workflow {
+    grid-template-columns: 1fr;
+  }
+}

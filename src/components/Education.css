@@ -1,0 +1,96 @@
+.education {
+  padding: 6rem 0;
+  background: var(--bg-white);
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.education-card {
+  background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-lavender));
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 15px var(--shadow);
+  transition: all 0.3s;
+}
+
+.education-card:hover {
+  transform: translateY(-5px) rotate(1deg);
+  box-shadow: 0 8px 25px var(--shadow-hover);
+}
+
+.education-card:nth-child(2) {
+  background: linear-gradient(135deg, var(--pastel-purple), var(--pastel-pink));
+}
+
+.education-card:nth-child(3) {
+  background: linear-gradient(135deg, var(--pastel-green), var(--pastel-blue));
+}
+
+.education-card:nth-child(4) {
+  background: linear-gradient(135deg, var(--pastel-peach), var(--pastel-yellow));
+}
+
+.education-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.degree {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.school {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.education-meta {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.period,
+.gpa {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  padding: 0.4rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  color: white;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .education {
+    padding: 4rem 0;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .education-card {
+    padding: 1.5rem;
+  }
+
+  .degree {
+    font-size: 1.15rem;
+  }
+}
