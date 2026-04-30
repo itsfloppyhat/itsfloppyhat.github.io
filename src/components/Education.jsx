@@ -3,7 +3,7 @@ import './Education.css';
 function Education() {
   const education = [
     {
-      degree: 'Fullstack AI/ML Certification',
+      degree: 'AI/ML Certification',
       school: 'University of North Florida x Fullstack Academy',
       period: 'October 2025',
       icon: '🤖'

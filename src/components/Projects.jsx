@@ -1,4 +1,5 @@
 import './Projects.css';
+import pancakeIcon from '../assets/pancake-icon.png';
 
 function Projects({ onPancakeClick }) {
   const projects = [
@@ -24,21 +25,38 @@ function Projects({ onPancakeClick }) {
       <div className="container">
         <h2 className="section-title">Projects</h2>
 
-        <div className="featured-project" onClick={onPancakeClick}>
-          <div className="featured-badge">⭐ Featured iOS Project</div>
-          <h3 className="project-name">Pancake - AI Running Coach</h3>
-          <p className="project-tagline">iOS AI-powered running app with dynamic music curation</p>
-          <p className="project-description">
-            Revolutionary iOS running application that uses AI to dynamically adjust music based on your
-            heart rate and running goals. Built with SwiftUI and integrates ChatGPT, Apple Health, and Apple Music.
-          </p>
-          <div className="project-tech">
-            <span className="tech-tag">SwiftUI</span>
-            <span className="tech-tag">ChatGPT API</span>
-            <span className="tech-tag">HealthKit</span>
-            <span className="tech-tag">MusicKit</span>
+        <div
+          className="featured-project"
+          onClick={onPancakeClick}
+          onKeyDown={(event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+              onPancakeClick();
+            }
+          }}
+          role="button"
+          tabIndex="0"
+        >
+          <div className="featured-project-content">
+            <div className="featured-copy">
+              <div className="featured-badge">⭐ Featured iOS + watchOS Project</div>
+              <h3 className="project-name">Pancake - AI Running Assistant</h3>
+              <p className="project-tagline">iPhone + Apple Watch app that adapts Apple Music to live run effort</p>
+              <p className="project-description">
+                Pancake learns a runner's music taste, reads workout segments and live HealthKit signals,
+                and uses Apple Foundation Models to choose the next Apple Music or local-library song without repeats.
+              </p>
+              <div className="project-tech">
+                <span className="tech-tag">SwiftUI</span>
+                <span className="tech-tag">Apple Foundation Models</span>
+                <span className="tech-tag">HealthKit</span>
+                <span className="tech-tag">MusicKit</span>
+                <span className="tech-tag">WatchConnectivity</span>
+                <span className="tech-tag">CoreLocation</span>
+              </div>
+              <button className="btn btn-primary">Learn More →</button>
+            </div>
+            <img src={pancakeIcon} alt="Pancake app icon" className="featured-icon" />
           </div>
-          <button className="btn btn-primary">Learn More →</button>
         </div>
 
         <div className="projects-grid">

@@ -1,4 +1,5 @@
 import './Pancake.css';
+import pancakeIcon from '../assets/pancake-icon.png';
 
 function Pancake({ onBack }) {
   return (
@@ -6,14 +7,16 @@ function Pancake({ onBack }) {
       <button className="back-button" onClick={onBack}>← Back to Portfolio</button>
 
       <div className="pancake-hero">
+        <img src={pancakeIcon} alt="Pancake app icon" className="pancake-app-icon" />
         <h1 className="pancake-title">Pancake</h1>
-        <p className="pancake-subtitle">AI-Powered Running Coach for iOS</p>
+        <p className="pancake-subtitle">AI-powered running assistant for iPhone and Apple Watch</p>
         <div className="pancake-tech-stack">
           <span className="tech-badge">SwiftUI</span>
-          <span className="tech-badge">ChatGPT API</span>
+          <span className="tech-badge">Apple Foundation Models</span>
           <span className="tech-badge">HealthKit</span>
           <span className="tech-badge">MusicKit</span>
-          <span className="tech-badge">Core Location</span>
+          <span className="tech-badge">WatchConnectivity</span>
+          <span className="tech-badge">CoreLocation</span>
         </div>
       </div>
 
@@ -21,18 +24,18 @@ function Pancake({ onBack }) {
         <section className="pancake-section">
           <h2>The Problem</h2>
           <p>
-            Music has a significant impact on runners - the flow state that runners enter and musical beats
-            resonate in the same areas of the brain. However, static playlists can cause effort level spikes
-            or drops during runs.
+            Runners should not have to manage a playlist mid-run. Static playlists ignore the workout plan,
+            the current interval, and live effort signals like heart rate, so the next song can push the runner
+            too hard or fail to support a harder segment.
           </p>
           <p>
-            <strong>Zone 2 running</strong> is the latest trend in the running world, where you keep your
-            heart rate at a low rate (typically 100-140 BPM). But imagine hearing an intense track when
-            trying to stay in Zone 2, or a slow ballad when pushing for a personal record.
+            Pancake is built around a simple product idea: learn what the runner likes, watch what the run is
+            asking of them, and keep music moving toward the intended effort without forcing the runner to
+            reach for their phone.
           </p>
           <p className="highlight-text">
-            Pancake solves this by dynamically adjusting music based on your real-time heart rate and
-            running goals.
+            The app treats AI as a suggestion engine and surrounds it with deterministic product logic for
+            playback, no-repeat protection, watch communication, and fallback handling.
           </p>
         </section>
 
@@ -41,50 +44,50 @@ function Pancake({ onBack }) {
           <div className="features-grid">
             <div className="feature-card">
               <div className="feature-icon">🏃</div>
-              <h3>Interval Training</h3>
+              <h3>Watch-Guided Runs</h3>
               <p>
-                Build custom runs with multiple intervals - a feature often locked behind paywalls in
-                other apps. Set intensity levels for each segment and track your progress.
+                Apple Watch workouts track structured segments, live heart rate, GPS distance, pace,
+                haptics, and phone handoff while the iPhone handles heavier music intelligence.
               </p>
             </div>
             <div className="feature-card">
               <div className="feature-icon">🎵</div>
               <h3>AI Music Curation</h3>
               <p>
-                ChatGPT analyzes your heart rate, running plan, and current segment to select the perfect
-                song from Apple Music, keeping you in your target zone.
+                Apple Foundation Models prompts combine taste, planned effort, heart-rate drift, playback
+                constraints, and current segment context to generate the next song.
               </p>
             </div>
             <div className="feature-card">
               <div className="feature-icon">⌚</div>
-              <h3>Apple Watch Integration</h3>
+              <h3>Resilient Watch Sync</h3>
               <p>
-                Start runs from your watch with real-time metrics: heart rate, cadence, distance, pace,
-                and calories burned. All data syncs to Apple Health.
+                WatchConnectivity sends immediately when reachable and falls back to durable delivery when
+                the phone is locked, delayed, or temporarily unavailable.
               </p>
             </div>
             <div className="feature-card">
               <div className="feature-icon">💬</div>
-              <h3>AI Motivation</h3>
+              <h3>Song Check Lab</h3>
               <p>
-                Receive personalized motivational speeches before your run, generated by AI based on
-                your goals and workout plan.
+                A built-in prompt and playback test surface makes recommendations inspectable before a run,
+                which keeps AI behavior reviewable instead of opaque.
               </p>
             </div>
             <div className="feature-card">
               <div className="feature-icon">📊</div>
-              <h3>Performance Tracking</h3>
+              <h3>No-Repeat Protection</h3>
               <p>
-                Access comprehensive run history pulled from Apple Health, including dates, times,
-                effort levels, and distance metrics.
+                Song identity is normalized across generated suggestions and actual playback metadata so
+                live versions, remasters, punctuation, and formatting variants do not repeat.
               </p>
             </div>
             <div className="feature-card">
               <div className="feature-icon">🎧</div>
-              <h3>Smart Preferences</h3>
+              <h3>Apple Music Taste Import</h3>
               <p>
-                Import your favorite songs, artists, and genres to train the recommendation system
-                and avoid the cold-start problem.
+                Apple Music playlists, artists, songs, and genres become preference signals for the model
+                and playback resolver instead of a fixed queue.
               </p>
             </div>
           </div>
@@ -95,23 +98,23 @@ function Pancake({ onBack }) {
           <div className="workflow">
             <div className="workflow-step">
               <div className="step-number">1</div>
-              <h4>Plan Your Run</h4>
-              <p>Create custom intervals with different intensity levels (Easy, Medium, Hard) and set your target distance or time.</p>
+              <h4>Complete Setup</h4>
+              <p>Sign in, grant Health and Location access, connect Apple Music, import taste, run Song Check, and confirm watch readiness.</p>
             </div>
             <div className="workflow-step">
               <div className="step-number">2</div>
-              <h4>Start on Apple Watch</h4>
-              <p>Launch your workout directly from your watch. The app connects to Apple Health to monitor all your metrics in real-time.</p>
+              <h4>Plan on iPhone</h4>
+              <p>Create a run with structured segments so Pancake knows the intended effort before the workout starts.</p>
             </div>
             <div className="workflow-step">
               <div className="step-number">3</div>
-              <h4>AI Curates Music</h4>
-              <p>Based on your current heart rate, target zone, and music preferences, ChatGPT selects the perfect song to keep you on pace.</p>
+              <h4>Start on Apple Watch</h4>
+              <p>The watch owns workout controls and live metrics while sending heart-rate and segment updates back to the phone.</p>
             </div>
             <div className="workflow-step">
               <div className="step-number">4</div>
-              <h4>Track Progress</h4>
-              <p>View real-time metrics on your watch and review detailed history in the app. All workouts save to Apple Health.</p>
+              <h4>Generate and Prefetch</h4>
+              <p>The iPhone generates songs, prefetches the next option, blocks repeats, and falls back when a catalog result is unavailable.</p>
             </div>
           </div>
         </section>
@@ -120,49 +123,47 @@ function Pancake({ onBack }) {
           <h2>Technical Architecture</h2>
           <div className="tech-details">
             <div className="tech-detail">
-              <h4>Pure SwiftUI Application</h4>
+              <h4>iPhone + Apple Watch Architecture</h4>
               <p>
-                Built entirely with SwiftUI for the Apple Ecosystem, ensuring native performance and
-                seamless integration with iOS and watchOS.
+                The watch owns workout controls, heart-rate updates, GPS distance, and segment progress.
+                The iPhone owns Foundation Models generation, Apple Music catalog search, playback, and history.
               </p>
             </div>
             <div className="tech-detail">
-              <h4>API Integrations</h4>
+              <h4>Apple Frameworks</h4>
               <ul>
-                <li><strong>ChatGPT API:</strong> Powers music recommendations and motivational content</li>
-                <li><strong>HealthKit:</strong> Real-time heart rate, cadence, and workout metrics</li>
-                <li><strong>MusicKit:</strong> Apple Music integration for playback control</li>
-                <li><strong>Core Location:</strong> GPS tracking for distance and pace</li>
+                <li><strong>Apple Foundation Models:</strong> Run-aware prompt generation for song recommendations</li>
+                <li><strong>HealthKit:</strong> Real-time heart rate and workout metrics</li>
+                <li><strong>MusicKit and MediaPlayer:</strong> Apple Music and local-library playback resolution</li>
+                <li><strong>WatchConnectivity:</strong> Immediate and durable watch-to-phone updates</li>
+                <li><strong>CoreLocation:</strong> GPS tracking for distance and pace</li>
               </ul>
             </div>
             <div className="tech-detail">
-              <h4>Data Management</h4>
+              <h4>Product Reliability</h4>
               <p>
-                Uses CloudKit for user authentication and SwiftData for local storage. All workout
-                data is stored in Apple Health for seamless integration with the Apple ecosystem.
+                Song generation is serialized, candidate songs are prefetched, unavailable songs fall back
+                to playable options, and Sign in with Apple state is validated against Apple's credential
+                provider rather than trusting a stale local flag.
               </p>
             </div>
           </div>
         </section>
 
         <section className="pancake-section">
-          <h2>Future Enhancements</h2>
+          <h2>Production Boundaries & Next Steps</h2>
           <ul className="future-features">
             <li>
-              <strong>Performance Analysis:</strong> AI-driven insights with race time predictions for
-              5K, 10K, half marathon, and marathon distances
+              <strong>Beta scope:</strong> First-run onboarding, Apple Music taste import, Song Check,
+              watch-driven run control, generated playback, no-repeat protection, and background audio hardening.
             </li>
             <li>
-              <strong>Smart Recommendations:</strong> Next run suggestions based on heart rate trends
-              and recovery status
+              <strong>Hidden prototypes:</strong> Friends/social running client, local notification preview,
+              and spoken comment playback.
             </li>
             <li>
-              <strong>Social Features:</strong> Friend notifications when you start a run, with the
-              ability to send voice shoutouts (NLP-filtered for safety)
-            </li>
-            <li>
-              <strong>Watch-Only Mode:</strong> Pre-generated playlists (slow, steady, upbeat) for
-              standalone Apple Watch workouts
+              <strong>Production backend work:</strong> APNs, push token registration, friend graph,
+              invitations, comment delivery, moderation, and reporting controls before social features ship.
             </li>
           </ul>
         </section>
@@ -170,18 +171,19 @@ function Pancake({ onBack }) {
         <section className="pancake-section highlight-section">
           <h2>Why Pancake?</h2>
           <p>
-            This project showcases the intersection of AI and mobile development, demonstrating proficiency in:
+            Pancake demonstrates product judgment and systems thinking across a modern Apple stack:
           </p>
           <ul className="why-list">
-            <li>Building complex iOS applications with SwiftUI</li>
-            <li>Integrating multiple Apple frameworks (HealthKit, MusicKit, CloudKit)</li>
-            <li>Implementing LLM-powered features with real-time data</li>
-            <li>Creating seamless Apple Watch and iPhone experiences</li>
-            <li>Designing user-centric health and fitness applications</li>
+            <li>Building a native iPhone and Apple Watch product with SwiftUI</li>
+            <li>Integrating HealthKit, MusicKit, MediaPlayer, CoreLocation, and WatchConnectivity</li>
+            <li>Using Foundation Models without relying on prompts for correctness</li>
+            <li>Handling asynchronous workout state, playback failures, and locked-phone runs</li>
+            <li>Keeping a complex AI-assisted system simple for runners during a workout</li>
           </ul>
           <p className="closing-statement">
-            Pancake represents my ability to identify real-world problems and build innovative,
-            AI-powered solutions that enhance user experiences through intelligent technology.
+            The interesting work is not just calling a model and playing a song. The engineering is in the
+            latency, permissions, watch communication, playback failure modes, privacy boundaries, and
+            repeat prevention that make the runner experience feel simple.
           </p>
         </section>
       </div>

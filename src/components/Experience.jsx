@@ -6,8 +6,13 @@ function Experience() {
       title: 'AI/ML Development Teaching Assistant',
       company: 'FullStack Academy',
       period: 'November 2025 - Present',
-      description: 'Delivering advanced instruction and mentorship in Python-based machine learning and deep learning (TensorFlow, Keras), guiding students through real-world model development, evaluation, and deployment while translating complex AI concepts into practical, industry-relevant applications.',
-      skills: ['Python', 'TensorFlow', 'Keras', 'Machine Learning', 'Deep Learning']
+      achievements: [
+        'Instruct core bootcamp curriculum across Python, data wrangling, machine learning, deep learning, NLP, LLMs, generative AI, and agentic AI',
+        'Teach advanced topics including SMOTE for class imbalance, MLOps pipelines, deployment practices, and Vibe Coding',
+        'Grade assignments and projects with detailed written feedback that reinforces technical concepts and implementation quality',
+        'Run office hours and one-on-one tutoring for debugging, model development, and conceptual questions'
+      ],
+      skills: ['Python', 'Machine Learning', 'Deep Learning', 'NLP', 'Generative AI', 'MLOps']
     },
     {
       title: 'Technology Advisor',
@@ -17,15 +22,20 @@ function Experience() {
         'Saved a $40 million customer by overhauling a broken reporting process with automations in Cognos, AS400, Salesforce, and Microsoft Excel',
         'Created automations that saved hundreds of man-hours and reports that guided C-Suite level decisions',
         'Pioneered the company\'s transition to the new Transportation Management System by connecting first EDI customer',
-        'Employee of the Month November 2023, 4 nominations in 2025'
+        'Employee of the Month, November 2023'
       ],
-      skills: ['Automation', 'Cognos', 'Salesforce', 'Process Optimization']
+      skills: ['Automation', 'Cognos', 'AS400', 'Salesforce', 'EDI', 'Excel']
     },
     {
       title: 'Software Systems Analyst',
       company: 'First Down Mortgage',
       period: 'March 2021 - August 2021',
-      skills: ['Systems Analysis', 'Software Development']
+      achievements: [
+        'Built Salesforce Lightning and BombBomb automations to trigger stage-based loan-process video emails',
+        'Developed TellTheStory, a React and Express app with MailChimp integration that transferred loan details from loan officer to processor',
+        'Helped speed the loan process to 9-14 days while improving Google reviews and referral momentum'
+      ],
+      skills: ['React', 'Express', 'Salesforce', 'MailChimp', 'BombBomb']
     }
   ];
 

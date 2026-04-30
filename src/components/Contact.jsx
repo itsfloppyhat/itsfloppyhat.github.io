@@ -11,10 +11,10 @@ function Contact() {
         </p>
 
         <div className="contact-grid">
-          <a href="mailto:mlucas24@icloud.com" className="contact-card">
+          <a href="mailto:mattlucascodes@gmail.com" className="contact-card">
             <div className="contact-icon">📧</div>
             <h3>Email</h3>
-            <p>mlucas24@icloud.com</p>
+            <p>mattlucascodes@gmail.com</p>
           </a>
 
           <a href="tel:+19047909492" className="contact-card">

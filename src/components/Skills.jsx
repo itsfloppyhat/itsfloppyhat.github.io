@@ -7,50 +7,58 @@ function Skills() {
       skills: [
         'Statistical Machine Learning',
         'Deep Learning',
-        'Data Wrangling',
-        'Data Visualization',
         'Natural Language Processing',
-        'LLM',
-        'Agentic AI'
+        'LLMs',
+        'Generative AI',
+        'Agentic AI',
+        'SMOTE',
+        'MLOps'
       ],
       icon: '🤖'
     },
     {
-      category: 'AI/ML Tools',
+      category: 'Languages & Frameworks',
       skills: [
         'Python',
+        'React',
+        'Node.js',
+        'Express',
+        'Flask',
+        'SwiftUI',
+        'JavaScript'
+      ],
+      icon: '🔧'
+    },
+    {
+      category: 'AI/ML Tools & Data',
+      skills: [
         'Pandas',
         'NumPy',
         'Keras',
         'TensorFlow',
         'Gemini',
-        'Google Cloud'
+        'Google Cloud',
+        'MySQL',
+        'MongoDB',
+        'Vertex DB'
       ],
-      icon: '🔧'
+      icon: '📊'
     },
     {
-      category: 'iOS Development',
+      category: 'Apple & Enterprise',
       skills: [
-        'SwiftUI',
-        'CloudKit',
-        'SwiftData',
+        'Apple Foundation Models',
         'HealthKit',
-        'MapKit',
-        'MusicKit'
+        'MusicKit',
+        'WatchConnectivity',
+        'SwiftData',
+        'CloudKit',
+        'AS400',
+        'Cognos',
+        'Salesforce',
+        'Microsoft Excel'
       ],
       icon: '📱'
-    },
-    {
-      category: 'Full Stack',
-      skills: [
-        'React',
-        'Node.js',
-        'Express',
-        'Flask',
-        'MySQL',
-        'MongoDB'
-      ],
-      icon: '💻'
     }
   ];
 

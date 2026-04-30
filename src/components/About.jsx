@@ -7,32 +7,35 @@ function About() {
         <h2 className="section-title">About Me</h2>
         <div className="about-content">
           <p className="about-text">
-            AI Developer with a <strong>Master's in Computer Science</strong> and applied experience across
-            machine learning, deep learning, and LLM-powered applications. Currently serving as a Teaching
-            Assistant for <strong>Fullstack Academy's AI/ML Bootcamp</strong>, where I support real-world model
-            development using Python, TensorFlow, and Keras.
+            AI Developer with a <strong>Master's in Computer Science</strong> and hands-on experience across
+            the full AI/ML stack, from data wrangling and classical machine learning to deep learning,
+            NLP, LLMs, generative AI, and agentic AI.
           </p>
           <p className="about-text">
-            I'm an active contributor to collaborative AI initiatives through the Code Alliance Incubator
-            and a proven hackathon performer with a strong drive to deliver practical, high-impact AI solutions.
-            My expertise spans across AI/ML development and iOS app creation using SwiftUI, combining cutting-edge
-            AI technologies with sleek, native mobile experiences.
+            I currently serve as a Teaching Assistant for <strong>FullStack Academy's AI/ML Bootcamp</strong>,
+            instructing Python, data wrangling, machine learning, deep learning, NLP, generative AI, agents,
+            SMOTE, MLOps, and Vibe Coding while grading projects and tutoring students through office hours.
+          </p>
+          <p className="about-text">
+            Alongside teaching and automation work, I build native Apple products like Pancake: an iPhone
+            and Apple Watch running assistant that combines SwiftUI, HealthKit, MusicKit, WatchConnectivity,
+            and Apple Foundation Models into a real workout experience.
           </p>
           <div className="about-highlights">
             <div className="highlight-card">
               <div className="highlight-icon">🎓</div>
-              <h3>Education</h3>
-              <p>Master's in Computer Science from Arizona State University</p>
+              <h3>AI Education</h3>
+              <p>FullStack Academy AI/ML instruction, mentoring, grading, and office hours</p>
             </div>
             <div className="highlight-card">
               <div className="highlight-icon">🤖</div>
-              <h3>AI/ML Expertise</h3>
-              <p>Deep Learning, NLP, LLM, and Agentic AI applications</p>
+              <h3>Applied AI/ML</h3>
+              <p>Machine learning, deep learning, NLP, LLMs, generative AI, and agents</p>
             </div>
             <div className="highlight-card">
               <div className="highlight-icon">📱</div>
-              <h3>iOS Development</h3>
-              <p>SwiftUI, CloudKit, and SwiftData native applications</p>
+              <h3>Native Apple Apps</h3>
+              <p>SwiftUI apps using HealthKit, MusicKit, WatchConnectivity, and Foundation Models</p>
             </div>
           </div>
         </div>
