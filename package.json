@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://itsfloppyhat.github.io",
+  "homepage": "https://floppyhat.tech",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
